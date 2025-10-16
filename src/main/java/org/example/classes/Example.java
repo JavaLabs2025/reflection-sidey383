@@ -1,5 +1,8 @@
 package org.example.classes;
 
+import org.example.generator.Generetable;
+
+@Generetable
 public class Example {
     int i;
 
