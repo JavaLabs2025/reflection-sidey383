@@ -1,7 +1,10 @@
 package org.example.classes;
 
+import org.example.generator.Generetable;
+
 import java.util.List;
 
+@Generetable
 public class Cart {
     private List<Product> items;
 
